@@ -1,0 +1,47 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f9;
+}
+
+.navbar-custom {
+    background: linear-gradient(90deg, #4f46e5, #6366f1);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: white !important;
+}
+
+.hero {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: white;
+    padding: 60px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.card-custom {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card-custom:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.dashboard-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.analytics-card {
+    background: linear-gradient(135deg,#4f46e5,#6366f1);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+}

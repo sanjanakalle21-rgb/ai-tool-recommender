@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container mt-5">
+
+<h2 class="mb-4">Admin Dashboard</h2>
+
+<div class="dashboard-box mb-4">
+
+<h4>Add New Tool</h4>
+
+<form method="POST" action="/add_tool">
+
+<div class="row">
+
+<div class="col-md-6">
+<input name="name" class="form-control mb-3" placeholder="Tool Name" required>
+</div>
+
+<div class="col-md-6">
+<input name="category" class="form-control mb-3" placeholder="Category" required>
+</div>
+
+<div class="col-md-6">
+<input name="profession" class="form-control mb-3" placeholder="Profession" required>
+</div>
+
+<div class="col-md-6">
+<input name="tasks" class="form-control mb-3" placeholder="Tasks" required>
+</div>
+
+<div class="col-md-4">
+<input name="skill" class="form-control mb-3" placeholder="Skill Level" required>
+</div>
+
+<div class="col-md-4">
+<input name="pricing" class="form-control mb-3" placeholder="Pricing" required>
+</div>
+
+<div class="col-md-4">
+<input name="rating" type="number" step="0.1"
+       class="form-control mb-3"
+       placeholder="Rating (1-5)" required>
+</div>
+
+<div class="col-md-12">
+<input name="url" class="form-control mb-3" placeholder="Website URL" required>
+</div>
+
+</div>
+
+<button class="btn btn-primary w-100">Add Tool</button>
+
+</form>
+
+</div>
+
+<div class="dashboard-box">
+<h4>All Tools</h4>
+
+<table class="table table-striped">
+<tr>
+<th>Name</th>
+<th>Category</th>
+<th>Rating</th>
+<th>Pricing</th>
+</tr>
+
+{% for tool in tools %}
+<tr>
+<td>{{ tool.name }}</td>
+<td>{{ tool.category }}</td>
+<td>{{ tool.rating }}</td>
+<td>{{ tool.pricing }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+</body>
+</html>
